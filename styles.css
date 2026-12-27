@@ -248,16 +248,11 @@ html.still .ghost.now { animation-play-state: paused; }
 .tool { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 28px clamp(32px, 5vw, 72px); align-items: center; margin-top: clamp(40px, 6vw, 76px); }
 .tool .txt p { margin-top: 14px; max-width: 34em; }
 .tool .txt a { display: inline-block; padding: 8px 0; font-weight: 600; }
-.chat { display: flex; align-items: flex-start; gap: 14px; padding: 22px; border-radius: 18px; background: var(--deep); color: #fff; }
-.chat > svg { flex: none; width: 44px; fill: none; stroke: var(--pulse); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
-.chat circle { fill: var(--deep3); stroke: none; }
-.who { font-weight: 600; }
-.who span { margin-left: 8px; color: var(--mist); font-size: 14px; font-weight: 400; }
-.bubble { margin-top: 8px; padding: 16px 18px; border-radius: 4px 18px 18px 18px; background: var(--deep2); }
-.bubble p + p { margin-top: 12px; }
-.tags { display: flex; flex-wrap: wrap; gap: 8px; }
-.tags span { padding: 2px 12px; border: 1.5px solid var(--pulse); border-radius: 99px; font-size: 14px; }
-@media (max-width: 560px) { .chat { padding: 16px; gap: 10px; } .chat > svg { width: 32px; } }
+.signal .ptitle { font-size: 19px; }
+.signal svg { display: block; width: 100%; height: auto; margin: 10px 0; overflow: visible; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.signal .trace { stroke: var(--pulse-ink); stroke-width: 3; }
+.signal .blip { stroke: var(--pulse-ink); stroke-width: 10; stroke-dasharray: .1 2000; animation: blip 4.5s linear infinite; }
+.signal .say { font-size: clamp(22px, 2.6vw, 30px); font-weight: 600; line-height: 1.3; max-width: 20em; }
 .beats { margin: 0; padding: 12px 24px; list-style: none; border-radius: 16px; background: var(--white); }
 .beats li { display: flex; align-items: center; gap: 18px; padding: 12px 0; font-weight: 500; }
 .beats li + li { border-top: 2px solid var(--rule); }
