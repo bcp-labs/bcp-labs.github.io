@@ -337,34 +337,6 @@
     io.observe($('play'));
   }
 
-  /* ---------- Healthcare Watch: two real changes from the CY 2027 Physician Fee Schedule final rule ---------- */
-
-  const source = 'https://www.cms.gov/newsroom/fact-sheets/calendar-year-cy-2027-medicare-physician-fee-schedule-final-rule';
-  const alerts = [
-    { title: 'Medicare physician payment rate goes down in 2027',
-      plain: 'The conversion factor drops 2.31% for most clinicians and 1.83% for qualifying APM participants. A one-year 2.5% increase for 2026 is ending.',
-      say: 'Starting January 1, the Medicare base rate is lower than it was in 2026.' },
-    { title: 'Some same-day services will be paid at 80%',
-      plain: 'When a separate office visit happens on the same day as a minor (0-day global) procedure, the most expensive service is paid in full and the other at 80%.',
-      say: 'Starting January 1, expect less on one of the two when you bill a visit with a same-day minor procedure.' }
-  ];
-  const tabs = [...document.querySelectorAll('[data-a]')];
-  const alertCard = i => {
-    const a = alerts[i];
-    $('msg').innerHTML = `<p class="chan"># healthcare-watch</p>
-      <div class="post"><span class="av" aria-hidden="true">HW</span><div>
-        <p class="who"><b>Healthcare Watch</b><i>APP</i><span>9:00 AM</span></p>
-        <p class="head1">${a.title}</p>
-        <p><b>Final rule</b> \u00b7 Takes effect January 1, 2027</p>
-        <p><b>In plain English (AI draft)</b><br>${a.plain}</p>
-        <p><b>Say to a clinician (AI draft)</b></p><q>${a.say}</q>
-        <p><a href="${source}">CMS fact sheet: CY 2027 fee schedule final rule</a></p>
-      </div></div>`;
-    tabs.forEach((b, k) => b.setAttribute('aria-pressed', k === i));
-  };
-  tabs.forEach((b, i) => b.addEventListener('click', () => alertCard(i)));
-  alertCard(0);
-
   /* ---------- Form to JSON ---------- */
 
   const fields = [
