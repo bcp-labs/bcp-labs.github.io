@@ -248,11 +248,19 @@ html.still .ghost.now { animation-play-state: paused; }
 .tool { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 28px clamp(32px, 5vw, 72px); align-items: center; margin-top: clamp(40px, 6vw, 76px); }
 .tool .txt p { margin-top: 14px; max-width: 34em; }
 .tool .txt a { display: inline-block; padding: 8px 0; font-weight: 600; }
-.signal .ptitle { font-size: 19px; }
-.signal svg { display: block; width: 100%; height: auto; margin: 10px 0; overflow: visible; fill: none; stroke-linecap: round; stroke-linejoin: round; }
-.signal .trace { stroke: var(--pulse-ink); stroke-width: 3; }
-.signal .blip { stroke: var(--pulse-ink); stroke-width: 10; stroke-dasharray: .1 2000; animation: blip 4.5s linear infinite; }
-.signal .say { font-size: clamp(22px, 2.6vw, 30px); font-weight: 600; line-height: 1.3; max-width: 20em; }
+.news { padding: 22px clamp(18px, 3vw, 34px) 26px; background: #fffdf7; font-family: Georgia, 'Times New Roman', serif; line-height: 1.45; box-shadow: 0 14px 30px rgb(15 26 41 / .14); transform: rotate(-1deg); }
+.mast { text-align: center; font-size: clamp(26px, 3.4vw, 40px); font-weight: 700; }
+.dateline { margin-top: 6px; padding: 5px 0; border-top: 3px double var(--ink); border-bottom: 1px solid var(--ink); text-align: center; font-size: 14px; font-style: italic; }
+.headline { margin-top: 16px; text-align: center; font-size: clamp(24px, 2.8vw, 34px); font-weight: 700; line-height: 1.2; }
+.deck { margin: 8px auto 0; max-width: 30em; text-align: center; font-size: 17px; font-style: italic; }
+.deck span { font-size: 14px; white-space: nowrap; }
+.cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--ink); font-size: 15px; }
+.cols p { padding: 0 14px; }
+.cols p + p { border-left: 1px solid var(--rule); }
+.cols p:first-child { padding-left: 0; }
+.cols p:last-child { padding-right: 0; }
+.cols b { display: block; margin-bottom: 4px; font-variant: small-caps; font-size: 17px; }
+@media (max-width: 560px) { .cols { grid-template-columns: minmax(0, 1fr); gap: 12px; } .cols p { padding: 0; } .cols p + p { border-left: 0; border-top: 1px solid var(--rule); padding-top: 12px; } }
 .beats { margin: 0; padding: 12px 24px; list-style: none; border-radius: 16px; background: var(--white); }
 .beats li { display: flex; align-items: center; gap: 18px; padding: 12px 0; font-weight: 500; }
 .beats li + li { border-top: 2px solid var(--rule); }
