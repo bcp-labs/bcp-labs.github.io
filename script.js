@@ -141,30 +141,21 @@
     {
       lead: 'Your first call. The practice manager says:',
       quote: '\u201cWe have patients booked, and we still can\'t prescribe.\u201d',
-      q: 'What do you open with?',
-      best: 1,
-      o: [
-        ['Start the standard kickoff agenda from the top', 'It covers everything except the one thing they called about.'],
-        ['Ask what matters most to them right now', 'They name it in one sentence: prescribing controlled substances.'],
-        ['Offer a discount to stay', 'The price was never the problem. They still can\'t prescribe.']
-      ]
-    },
-    {
-      q: 'The original plan no longer fits. What happens to the timeline?',
+      q: 'Two weeks are already gone. What happens to the timeline?',
       best: 0,
       o: [
-        ['Restart the 60-day clock and agree on a new order of work', 'Everyone now has the same dates and the same first priority.'],
+        ['Restart the 60-day clock and build a fresh plan', 'Everyone now has the same dates and a clean start.'],
         ['Keep the original dates and compress what\'s left', 'The plan still starts with things they don\'t need yet.'],
         ['Promise everything will be done by Friday', 'Some steps depend on outside parties, so the promise breaks.']
       ]
     },
     {
-      q: 'What do you set up first?',
-      best: 2,
+      q: 'How do you find out what comes first?',
+      best: 1,
       o: [
-        ['Every module in the standard order', 'It\'s thorough, and prescribing sits in the middle of the list.'],
-        ['Billing and lab connections', 'Both matter later. Lab connections take weeks, and prescribing is still blocked.'],
-        ['E-prescribing, then EPCS', 'EPCS builds on e-prescribing, and it\'s what they need to see patients.']
+        ['Start the standard kickoff agenda from the top', 'It covers everything except the one thing they called about.'],
+        ['Ask what matters most to them right now', 'They name it in one sentence: prescribing controlled substances.'],
+        ['Offer a discount to stay', 'The price was never the problem. They still can\'t prescribe.']
       ]
     },
     {
@@ -175,30 +166,39 @@
         ['Stay on the call and go through it with them', 'Questions get answered on the spot.'],
         ['Point them to the other platform\'s support', 'They\'re right back to waiting.']
       ]
+    },
+    {
+      q: 'Verification is done. What do you set up first?',
+      best: 2,
+      o: [
+        ['Every module in the standard order', 'It\'s thorough, and prescribing sits in the middle of the list.'],
+        ['Billing and lab connections', 'Both matter later. Lab connections take weeks, and prescribing is still blocked.'],
+        ['E-prescribing, then EPCS', 'EPCS builds on e-prescribing, and it\'s what they need to see patients.']
+      ]
     }
   ];
 
   // A small line drawing for each choice
   const art = [
     [
-      'M14 10h-3v30h26V10h-3M18 6h12v8H18zM17 22h14M17 29h14M17 35h8',
-      'M6 7h27v19H19l-7 7v-7H6zM39 17h3v18h-4v6l-6-6H22M16 13q0-3 3.5-3t3.5 3q0 2-3.5 3.5M19.5 20.5v.5',
-      'M24 6h17v17L23 41 6 24zM33 14v.5M17 24l7 7'
-    ],
-    [
       'M40 24a16 16 0 1 1-5-11.5M36 5v8h-8M24 15v10l7 4',
       'M6 24h12M12 18l6 6-6 6M42 24H30M36 18l-6 6 6 6M24 8v32',
       'M8 11h32v29H8zM8 19h32M16 7v8M32 7v8M21 35V25h7M21 30h6'
     ],
     [
-      'M8 8h13v13H8zM27 8h13v13H27zM8 27h13v13H8zM27 27h13v13H27z',
-      'M19 7h10M21 7v12L10 38q-1 3 2 3h24q3 0 2-3L27 19V7M15 30h18',
-      'M12 7h24v8H12zM15 15v23q0 3 3 3h12q3 0 3-3V15M20 28h8M24 24v8'
+      'M14 10h-3v30h26V10h-3M18 6h12v8H18zM17 22h14M17 29h14M17 35h8',
+      'M6 7h27v19H19l-7 7v-7H6zM39 17h3v18h-4v6l-6-6H22M16 13q0-3 3.5-3t3.5 3q0 2-3.5 3.5M19.5 20.5v.5',
+      'M24 6h17v17L23 41 6 24zM33 14v.5M17 24l7 7'
     ],
     [
       'M6 12h36v25H6zM6 13l18 14 18-14',
       'M8 28v-4a16 16 0 0 1 32 0v4M8 27h6v11h-3q-3 0-3-3zM40 27h-6v11h3q3 0 3-3zM37 38q0 4-6 4h-5',
       'M24 6v36M10 10h24l6 5-6 5H10zM38 25H16l-5 4.5 5 4.5h22z'
+    ],
+    [
+      'M8 8h13v13H8zM27 8h13v13H27zM8 27h13v13H8zM27 27h13v13H27z',
+      'M19 7h10M21 7v12L10 38q-1 3 2 3h24q3 0 2-3L27 19V7M15 30h18',
+      'M12 7h24v8H12zM15 15v23q0 3 3 3h12q3 0 3-3V15M20 28h8M24 24v8'
     ]
   ];
 
@@ -306,7 +306,7 @@
     $('answer').replaceChildren(...box);
     light(at, true);
     [...marks, ...ghosts].forEach(el => el.classList.remove('now'));
-    $('status').textContent = ['Priority is clear', 'New plan agreed', 'Prescribing enabled', 'Live'][at];
+    $('status').textContent = ['Clock restarted', 'Priority is clear', 'Identity verified', 'Live'][at];
     if (at === 3) monitor.classList.add('live', 'run');
 
     const last = at === steps.length - 1;
