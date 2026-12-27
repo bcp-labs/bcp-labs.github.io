@@ -159,7 +159,7 @@
       ]
     },
     {
-      q: 'EPCS requires each prescriber to pass identity verification on a separate platform. It\'s outside your scope. What do you do?',
+      q: 'Before anyone can prescribe, each prescriber has to pass identity verification on a separate platform. What do you do?',
       best: 1,
       o: [
         ['Send the instructions and check back next week', 'If a prescriber gets stuck, nobody is there to help.'],
