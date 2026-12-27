@@ -370,7 +370,12 @@ html.still .blip { display: none; }
 @media (max-width: 700px) {
   .bar .wide { display: none; }
   .bar nav a { padding: 0 12px; }
-  .scene svg { min-width: 0; width: 1000px; }
+  /* phones: show every drawing, with slightly heavier lines since it is scaled down */
+  .scene svg { min-width: 0; width: 140.2%; margin-left: -22.4%; }
+  .scene .line { stroke-width: 6.5; }
+  .scene .spark { stroke-width: 15; }
+  .scene .thin path { stroke-width: 4; }
+  .scene .thin .ok { stroke-width: 8; }
   .proof dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 18px; }
   .hero .pause { position: relative; right: auto; bottom: auto; margin-top: 20px; }
   .convert { grid-template-columns: minmax(0, 1fr); gap: 12px; }
