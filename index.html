@@ -273,20 +273,16 @@
             <p><a href="https://github.com/bcp-labs/healthcare-watch">See Healthcare Watch on GitHub</a></p>
           </div>
           <div>
-            <svg class="gazette" viewBox="0 0 120 110" aria-hidden="true">
-            <g class="page">
-              <path class="fold" d="M24 32H12v54q0 10 12 10"/>
-              <path class="sheet" d="M24 16h82v70q0 10-10 10H24q0 0 0-10z"/>
-              <path class="head" pathLength="1" d="M36 32h58"/>
-              <path class="photo" d="M36 45h24v20H36z"/>
-              <path class="ln" pathLength="1" d="M70 47h24"/>
-              <path class="ln" pathLength="1" d="M70 56h24"/>
-              <path class="ln" pathLength="1" d="M70 65h24"/>
-              <path class="ln" pathLength="1" d="M36 76h58"/>
-              <path class="ln" pathLength="1" d="M36 85h40"/>
-            </g>
-            <circle class="new" cx="106" cy="16" r="8"/>
-          </svg>
+            <div class="convert">
+            <div class="paper">
+              <p class="ptitle">Pick an alert</p>
+              <button type="button" data-a="0" aria-pressed="true">E-prescribing</button>
+              <button type="button" data-a="1" aria-pressed="false">CMS</button>
+              <button type="button" data-a="2" aria-pressed="false">Billing</button>
+            </div>
+            <div class="discord" id="msg" aria-live="polite"></div>
+            <p class="cap">Sample messages in the alerts' Discord layout. Every rule shown is made up.</p>
+          </div>
         </article>
 
         <article class="tool">

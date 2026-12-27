@@ -337,6 +337,31 @@
     io.observe($('play'));
   }
 
+  /* ---------- Healthcare Watch: sample Discord messages (all made up) ---------- */
+
+  const alerts = [
+    { hello: 'Did you know?', title: 'Example electronic prescribing rule', kind: 'Final rule', when: 'Effective date not listed in the record. Check the source.',
+      say: 'There is a new e-prescribing rule worth a look for your office.', what: 'A made-up rule used to show the format.', who: 'Prescribers in the made-up program', src: 'Read the official rule' },
+    { title: 'Example coverage reminder', kind: 'Reminder', when: 'Takes effect January 1 of a made-up year',
+      say: 'You may want to check your chart notes before billing this service.', what: 'A made-up reminder used to show the format.', who: 'Clinicians billing the made-up service', src: 'Read the CMS article' },
+    { title: 'A made-up same-day visit may be paid less', kind: 'Claim processing', when: 'Takes effect January 1 of a made-up year',
+      say: 'Once this takes effect, you may see a lower payment on one of the two services.', what: 'Once this starts, one of two same-day services pays less.', who: 'Clinicians billing the made-up services', src: 'Official title and link' }
+  ];
+  const tabs = [...document.querySelectorAll('[data-a]')];
+  const alertCard = i => {
+    const a = alerts[i];
+    $('msg').innerHTML = `<p class="from-bot">Healthcare Watch<i>APP</i><span>Today</span></p>${a.hello ? `<p class="hello">${a.hello}</p>` : ''}
+      <div class="embed"><p class="dlink">${a.title}</p><p><b>${a.kind}<br>${a.when}</b></p>
+      <p><b>\u{1F4AC} Say to a ${i ? 'clinician' : 'doctor'} (AI draft)</b><q>${a.say}</q></p>
+      <p><b>\u{1F4DD} What changed (AI draft)</b><br>${a.what}</p>
+      <p><b>\u{1F465} Who it affects (AI draft)</b><br>${a.who}</p>
+      <p><b>\u{1F517} Source</b><br><span class="dlink">${a.src}</span></p>
+      <small>Sample message, not a real record</small></div>`;
+    tabs.forEach((b, k) => b.setAttribute('aria-pressed', k === i));
+  };
+  tabs.forEach((b, i) => b.addEventListener('click', () => alertCard(i)));
+  alertCard(0);
+
   /* ---------- Form to JSON ---------- */
 
   const fields = [
