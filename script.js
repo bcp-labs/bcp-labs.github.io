@@ -141,10 +141,10 @@
     {
       lead: 'Your first call. The practice manager says:',
       quote: '\u201cWe have patients booked, and we still can\'t prescribe.\u201d',
-      q: 'Two weeks are already gone. What happens to the timeline?',
+      q: 'The original plan no longer fits. What happens to the timeline?',
       best: 0,
       o: [
-        ['Restart the 60-day clock and build a fresh plan', 'Everyone now has the same dates and a clean start.'],
+        ['Restart the 60-day clock and agree on a new order of work', 'Everyone now has the same dates and the same first priority.'],
         ['Keep the original dates and compress what\'s left', 'The plan still starts with things they don\'t need yet.'],
         ['Promise everything will be done by Friday', 'Some steps depend on outside parties, so the promise breaks.']
       ]
@@ -168,7 +168,7 @@
       ]
     },
     {
-      q: 'Verification is done. What do you set up first?',
+      q: 'What do you set up first?',
       best: 2,
       o: [
         ['Every module in the standard order', 'It\'s thorough, and prescribing sits in the middle of the list.'],
@@ -306,7 +306,7 @@
     $('answer').replaceChildren(...box);
     light(at, true);
     [...marks, ...ghosts].forEach(el => el.classList.remove('now'));
-    $('status').textContent = ['Clock restarted', 'Priority is clear', 'Identity verified', 'Live'][at];
+    $('status').textContent = ['New plan agreed', 'Priority is clear', 'Identity verified', 'Live'][at];
     if (at === 3) monitor.classList.add('live', 'run');
 
     const last = at === steps.length - 1;
