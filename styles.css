@@ -342,8 +342,9 @@ ul.leaf li:nth-child(3) { --late: 1.5s; }
 .contact .from { margin-top: 28px; font-size: 20px; color: var(--mist); }
 .contact p { margin-top: 16px; }
 .pulsebar { display: block; width: min(420px, 100%); height: auto; margin: 14px auto 0; fill: none; stroke: var(--pulse); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
-.pulsebar .blip { stroke: #fff; stroke-width: 8; stroke-dasharray: .1 2000; animation: blip 3.2s linear infinite; }
-@keyframes blip { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -1000; } }
+.pulsebar { overflow: visible; }
+.pulsebar .blip { stroke: #d6fff6; stroke-width: 5.5; stroke-dasharray: .1 2000; filter: drop-shadow(0 0 3px var(--pulse)); animation: blip 4.5s linear infinite; }
+@keyframes blip { 0% { stroke-dashoffset: 0; opacity: 0; } 15%, 85% { opacity: .75; } 100% { stroke-dashoffset: -1000; opacity: 0; } }
 .round { display: flex; justify-content: center; gap: clamp(24px, 6vw, 48px); }
 .round a { display: flex; flex-direction: column; align-items: center; gap: 8px; font-weight: 600; font-size: 14px; text-decoration: none; }
 .dial { display: flex; align-items: center; justify-content: center; width: 62px; height: 62px; border: 2px solid var(--gold); border-radius: 50%; transition: transform .2s, background-color .2s; }
