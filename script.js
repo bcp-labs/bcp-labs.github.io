@@ -371,16 +371,4 @@
     }, { threshold: .6 });
     io.observe(document.querySelector('.convert'));
   }
-
-  /* ---------- Copy email ---------- */
-
-  $('copy').addEventListener('click', async () => {
-    try {
-      await navigator.clipboard.writeText('brettc.pollard@gmail.com');
-      $('copied').textContent = 'Copied';
-      setTimeout(() => { $('copied').textContent = ''; }, 2500);
-    } catch {
-      $('copied').textContent = 'brettc.pollard@gmail.com';
-    }
-  });
 })();

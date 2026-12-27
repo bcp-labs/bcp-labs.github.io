@@ -342,8 +342,8 @@ ul.leaf li:nth-child(3) { --late: 1.5s; }
 .contact .from { margin-top: 28px; font-size: 20px; color: var(--mist); }
 .contact p { margin-top: 16px; }
 .pulsebar { display: block; width: min(420px, 100%); height: auto; margin: 14px auto 0; fill: none; stroke: var(--pulse); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
-.pulsebar .blip { stroke: #fff; stroke-dasharray: 60 2000; animation: blip 3.2s linear infinite; }
-@keyframes blip { from { stroke-dashoffset: 60; } to { stroke-dashoffset: -1000; } }
+.pulsebar .blip { stroke: #fff; stroke-width: 8; stroke-dasharray: .1 2000; animation: blip 3.2s linear infinite; }
+@keyframes blip { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -1000; } }
 .round { display: flex; justify-content: center; gap: clamp(24px, 6vw, 48px); }
 .round a { display: flex; flex-direction: column; align-items: center; gap: 8px; font-weight: 600; font-size: 14px; text-decoration: none; }
 .dial { display: flex; align-items: center; justify-content: center; width: 62px; height: 62px; border: 2px solid var(--gold); border-radius: 50%; transition: transform .2s, background-color .2s; }
@@ -351,12 +351,8 @@ ul.leaf li:nth-child(3) { --late: 1.5s; }
 .round a:hover .dial, .round a:focus-visible .dial { background: var(--deep2); transform: translateY(-4px); }
 .dial svg { width: 26px; height: 26px; fill: none; stroke: #fff; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 .addr { display: none; }
-.copyline button { position: relative; padding: 0 11px; min-height: 28px; border: 1.5px solid var(--deep3); border-radius: 99px; background: none; color: var(--mist); font: 500 13px/1 inherit; font-family: inherit; cursor: pointer; }
-.copyline button::after { content: ""; position: absolute; inset: -9px -4px; }
-.copyline button:hover { color: #fff; border-color: var(--mist); }
-.copyline span { display: block; min-height: 1.6em; font-size: 14px; color: var(--mist); }
-.contact .from { display: flex; align-items: center; justify-content: center; gap: 12px; margin-top: 12px; }
-.from svg { width: 46px; fill: none; stroke: var(--orange); stroke-width: 2; stroke-linecap: round; }
+.contact .from { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 28px; }
+.from svg { width: 22px; height: 22px; fill: none; stroke: var(--orange); stroke-width: 1.8; stroke-linejoin: round; }
 html.still .blip { display: none; }
 
 @media (max-width: 900px) {
@@ -405,7 +401,7 @@ html.still .blip { display: none; }
   .skip, .bar, .career, .case, .toolkit, .scene, .proof, .lead, .cta, .endline, .contact h2, .contact button, .contact .from, .resume h2 { display: none; }
   .hero .wrap, .contact { text-align: left; }
   .round { flex-direction: column; align-items: flex-start; gap: 4px; }
-  .dial, .pulsebar, .copyline { display: none; }
+  .dial, .pulsebar { display: none; }
   .addr { display: inline; white-space: pre; }
   .round a { flex-direction: row; gap: 0; }
   .hero, .resume, .contact { padding: 0; background: none; color: #000; }
