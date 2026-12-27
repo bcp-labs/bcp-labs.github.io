@@ -105,10 +105,10 @@ svg { display: block; }
 .pause:hover { color: #fff; border-color: var(--mist); }
 
 /* Motion: one pulse travels along the line, everything else plays once */
-.spark { stroke: #fff; stroke-width: 5; stroke-dasharray: 26 974; stroke-dashoffset: 26; opacity: 0; }
+.spark { stroke: #d6fff6; stroke-width: 8; stroke-dasharray: .1 999.9; stroke-dashoffset: 0; opacity: 0; filter: drop-shadow(0 0 3px var(--pulse)); }
 .run .spark { animation: travel var(--loop, 9s) linear var(--wait, 0s) infinite; }
 .hold .spark, .hold .glow, html.still .spark, html.still .glow { animation-play-state: paused; }
-@keyframes travel { 0% { stroke-dashoffset: 26; opacity: 1; } 100% { stroke-dashoffset: -974; opacity: 1; } }
+@keyframes travel { 0% { stroke-dashoffset: 0; opacity: 0; } 8%, 92% { opacity: .75; } 100% { stroke-dashoffset: -999.9; opacity: 0; } }
 
 #heroLine { stroke-dasharray: 1 1; animation: draw 2.4s cubic-bezier(.5, 0, .3, 1) both; }
 @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
@@ -163,7 +163,7 @@ figcaption, .cap { margin-top: 10px; color: var(--soft); font-size: 15px; }
 .draw .k[pathLength] { transition: stroke-dashoffset 1.8s cubic-bezier(.4, 0, .2, 1); }
 .draw .unit { transition: opacity .25s ease-out calc(var(--i) * 14ms), transform .35s cubic-bezier(.2, 1.4, .4, 1) calc(var(--i) * 14ms); transform-box: fill-box; transform-origin: 50% 100%; }
 .wait .unit { opacity: 0; transform: scaleY(.2); }
-.draw .spark { fill: none; stroke: var(--pulse); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; --loop: 7s; --wait: 1.8s; }
+.draw .spark { fill: none; stroke: var(--pulse); stroke-width: 6; stroke-dasharray: 26 974; filter: none; stroke-linecap: round; stroke-linejoin: round; --loop: 7s; --wait: 1.8s; }
 .ink { fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
 .ink * { stroke-dasharray: 1 1; transition: stroke-dashoffset 1.1s ease-out var(--late, .3s); }
 .wait .ink * { stroke-dashoffset: 1; }
@@ -178,7 +178,7 @@ figcaption, .cap { margin-top: 10px; color: var(--soft); font-size: 15px; }
 .monitor { margin-top: clamp(24px, 4vw, 44px); padding: 20px clamp(16px, 2.4vw, 32px) 18px; border-radius: 18px; background: var(--deep2); }
 .monitor svg { width: 100%; height: auto; }
 .monitor path { fill: none; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
-.monitor .spark { stroke: #fff; stroke-width: 7; --loop: 5s; --wait: 1.2s; }
+.monitor .spark { stroke: #d6fff6; stroke-width: 10; --loop: 5s; --wait: 1.2s; }
 .monitor .ghost { stroke: var(--deep3); }
 .monitor .beat { stroke: var(--pulse); stroke-width: 6; }
 .js .beat { stroke-dashoffset: 1; opacity: 0; transition: stroke-dashoffset 1.1s ease-out; }
