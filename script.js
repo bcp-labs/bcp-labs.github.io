@@ -115,7 +115,7 @@
     const line = $('heroLine'), len = line.getTotalLength(), fills = [...document.querySelectorAll('.fill path')];
     const reach = x => { let l = 0; while (l < len && line.getPointAtLength(l).x < x) l += 8; return l / len; };
     fills.forEach((f, i) => {
-      const x = [340, 694, 1008, 1222, 1140][i];
+      const x = [340, 775, 1008, 1222][i];
       f.classList.add('glow');
       f.style.setProperty('--at', (2.4 + reach(x) * 9).toFixed(2) + 's');
     });
