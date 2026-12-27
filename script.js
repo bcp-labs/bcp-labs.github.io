@@ -380,8 +380,7 @@
       $('copied').textContent = 'Copied';
       setTimeout(() => { $('copied').textContent = ''; }, 2500);
     } catch {
-      getSelection().selectAllChildren($('mail'));
-      $('copied').textContent = 'Address selected, ready to copy';
+      $('copied').textContent = 'brettc.pollard@gmail.com';
     }
   });
 })();
