@@ -247,6 +247,13 @@ html.still .ghost.now { animation-play-state: paused; }
 .toolkit { background: var(--mint); padding: clamp(56px, 8vw, 110px) 0; }
 .tool { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 28px clamp(32px, 5vw, 72px); align-items: center; margin-top: clamp(40px, 6vw, 76px); }
 .tool .txt p { margin-top: 14px; max-width: 34em; }
+.tool .txt a { display: inline-block; padding: 8px 0; font-weight: 600; }
+.alert { background: var(--white); border-radius: 14px; border-left: 8px solid var(--pulse-ink); padding: 20px 24px; }
+.alert p + p { margin-top: 10px; }
+.beats { margin: 0; padding: 12px 24px; list-style: none; border-radius: 16px; background: var(--white); }
+.beats li { display: flex; align-items: center; gap: 18px; padding: 12px 0; font-weight: 500; }
+.beats li + li { border-top: 2px solid var(--rule); }
+.beats b { flex: none; width: 42px; height: 42px; display: grid; place-items: center; border-radius: 50%; background: var(--deep); color: var(--pulse); font-size: 20px; }
 .convert { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 16px; }
 .convert .cap { grid-column: 1 / -1; }
 .paper { background: var(--white); border: 2.5px solid var(--ink); border-radius: 14px; padding: 18px; }
