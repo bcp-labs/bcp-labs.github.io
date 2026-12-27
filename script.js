@@ -29,7 +29,6 @@
   $('beats').setAttribute('viewBox', `0 0 ${8 + per * 23} ${rows === 1 ? 90 : 182}`);
   $('beats').innerHTML = Array.from({ length: rows }, (_, r) => beatRow(r)).join('');
 
-  $('tabs').innerHTML = Array.from({ length: 52 }, (_, i) => `<i style="--i:${i}"${i === 31 ? ' class="on"' : ''}></i>`).join('');
 
   document.querySelectorAll('.rack li').forEach(li => li.style.setProperty('--i', [...li.parentNode.children].indexOf(li)));
 
