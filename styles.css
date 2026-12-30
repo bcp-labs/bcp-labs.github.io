@@ -170,6 +170,7 @@ figcaption, .cap { margin-top: 10px; color: var(--soft); font-size: 15px; }
 .draw .dot { transition: opacity .3s 1.3s; }
 .before { max-width: 60em; margin-top: clamp(32px, 4vw, 52px); color: var(--soft); }
 .before strong { color: var(--ink); }
+.before + .before { margin-top: 16px; }
 
 /* Case study */
 .case { background: var(--deep); color: var(--white); padding: clamp(56px, 8vw, 110px) 0; }
