@@ -16,11 +16,11 @@
     return `<path class="unit ${i < 30 ? 'k' : 'f'}" style="stroke-width:2.6;--i:${i}" d="M${x} ${y + 24}v-12h8v-8h16v8h8v12zM${x + 13} ${y + 24}v-8h6v8"/>`;
   }).join('');
 
-  // 52 heartbeats: one long line, or two rows on a phone
-  const rows = innerWidth < 700 ? 2 : 1, per = 52 / rows;
+  // 53 heartbeats: one long line, or two rows on a phone
+  const rows = innerWidth < 700 ? 2 : 1, per = Math.ceil(53 / rows);
   const beatRow = r => {
     let d = `M4 ${72 + r * 92}`;
-    for (let i = 0; i < per; i++) {
+    for (let i = 0; i < Math.min(per, 53 - r * per); i++) {
       const h = [30, 44, 36, 56, 40, 50, 34][(i * 3 + r * 2) % 7];
       d += `h6l4 6 5-${h} 5 ${h + 8} 3-14`;
     }
