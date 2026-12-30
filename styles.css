@@ -245,6 +245,10 @@ html.still .ghost.now { animation-play-state: paused; }
 .result strong { display: block; font-size: clamp(32px, 4.6vw, 54px); font-weight: 600; line-height: 1.1; letter-spacing: -.03em; color: var(--pulse); }
 
 /* Toolkit */
+/* Testimonials */
+.praise { padding: clamp(56px, 8vw, 110px) 0; }
+.praise .top-line { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px 48px; padding-bottom: 28px; border-bottom: 2.5px solid var(--ink); }
+
 .toolkit { background: var(--mint); padding: clamp(56px, 8vw, 110px) 0; }
 .tool { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 28px clamp(32px, 5vw, 72px); align-items: center; margin-top: clamp(40px, 6vw, 76px); }
 .tool .txt p { margin-top: 14px; max-width: 34em; }
