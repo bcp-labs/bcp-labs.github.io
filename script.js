@@ -93,7 +93,7 @@
     };
     once([...document.querySelectorAll('.draw')], el => el.classList.add('wait'), el => { el.classList.remove('wait'); if (el === foot) build(); }, .3);
     once([...document.querySelectorAll('.big')], () => {}, count, .8);
-    once([...document.querySelectorAll('.head, .row .txt, .pair .txt, .tool .txt, .convert, .before, .skills h3, .resume article')],
+    once([...document.querySelectorAll('.head, .row .txt, .pair .txt, .tool .txt, .convert, .before, .angel, .skills h3, .resume article')],
       el => el.classList.add('rise'), el => { el.classList.add('risen'); el.classList.remove('rise'); }, .12);
     document.querySelectorAll('.proof dd').forEach(count);
   }
