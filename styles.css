@@ -333,6 +333,7 @@ ul.leaf li:nth-child(3) { --late: 1.5s; }
 .contact { background: var(--deep); color: #fff; padding: 0 0 clamp(48px, 7vw, 88px); overflow: hidden; }
 .contact { --orange: #f4583e; text-align: center; }
 .endline { width: 100%; height: max(230px, 18.75vw); fill: none; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+.endline .crown { fill: none; stroke: var(--deep3); stroke-width: 1.5; }
 .land { fill: var(--deep2); }
 .water { stroke: var(--deep3); stroke-width: 2; }
 .main { stroke-dasharray: 1 1; }
